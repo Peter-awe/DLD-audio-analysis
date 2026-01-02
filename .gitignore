@@ -1,0 +1,62 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Data and model files (too large for Git)
+DLD audio sample cut/
+DLD audio sample origin/
+Mel Spectrogram/
+dld_model.pth
+*.pth
+*.pt
+*.h5
+*.pkl
+
+# Generated files
+*.png
+*.jpg
+*.jpeg
+*.wav
+*.mp3
+
+# Logs and outputs
+logs/
+output/
+results/
+
+# System
+Thumbs.db
